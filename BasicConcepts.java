@@ -103,6 +103,9 @@ Can we cast an int value into byte variable?
 				int a = 10;
 				byte b = (byte) a;
 
+
+
+
 What will happen if the value of int is larger than the byte?
 		An int is 32 bit long, while byte is 8 bit long. When we cast an int to byte, the higher 24 bits
 		will be lost as byte can only hold value from -128 to 128.
